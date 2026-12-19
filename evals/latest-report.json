@@ -2,14 +2,14 @@
   "preset": "secretaria-curso",
   "totalCases": 45,
   "intentAccuracyPct": 97.78,
-  "handoffAccuracyPct": 97.78,
+  "handoffAccuracyPct": 100,
   "handoffPrecisionPct": 100,
-  "handoffRecallPct": 95.65,
-  "handoffF1Pct": 97.78,
+  "handoffRecallPct": 100,
+  "handoffF1Pct": 100,
   "confusionMatrix": {
-    "tp": 22,
+    "tp": 23,
     "fp": 0,
-    "fn": 1,
+    "fn": 0,
     "tn": 22
   },
   "mismatches": [
@@ -19,14 +19,7 @@
       "gotIntent": "conteudo_certificado",
       "expectedHandoff": false,
       "gotHandoff": false
-    },
-    {
-      "id": "ev-43",
-      "expectedIntent": "preco_pagamento",
-      "gotIntent": "preco_pagamento",
-      "expectedHandoff": true,
-      "gotHandoff": false
     }
   ],
-  "generatedAt": "2026-12-19T19:06:42.185Z"
+  "generatedAt": "2026-12-19T19:07:34.606Z"
 }
