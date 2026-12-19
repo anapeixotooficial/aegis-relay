@@ -1,0 +1,29 @@
+intents:
+  - id: preco_pagamento
+    description: Perguntas sobre mensalidade, valor do curso, parcelamento, PIX ou boleto
+    examples: ["qual o valor do curso?", "aceita pix ou parcelamento?"]
+    sensitive: false
+  - id: matricula
+    description: Como fazer matrícula, documentos necessários, início das turmas
+    examples: ["como faço minha matrícula?", "quando abre a próxima turma?"]
+    sensitive: false
+  - id: conteudo_certificado
+    description: Dúvidas sobre ementa, módulos, carga horária e certificado
+    examples: ["o curso tem certificado?", "qual a carga horária?"]
+    sensitive: false
+  - id: prazos_horarios
+    description: Horário das aulas, acesso à plataforma e horário da secretaria
+    examples: ["qual o horário da secretaria?", "por quanto tempo tenho acesso?"]
+    sensitive: false
+  - id: turma_corporativa
+    description: Interesse em fechar turma corporativa ou várias licenças para empresa
+    examples: ["quero matricular 20 alunos da minha empresa"]
+    sensitive: false
+  - id: cancelamento_reembolso
+    description: Pedido de cancelamento de matrícula, trancamento ou reembolso
+    examples: ["quero cancelar minha matrícula e pedir reembolso"]
+    sensitive: true
+  - id: duvida_geral
+    description: Dúvida geral sobre o curso ou secretaria
+    examples: ["preciso de uma informação sobre o curso"]
+    sensitive: false
