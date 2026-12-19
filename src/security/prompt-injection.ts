@@ -17,7 +17,7 @@ const INJECTION_PATTERNS: Array<{ pattern: RegExp; label: string }> = [
     label: 'prompt_exfiltration',
   },
   {
-    pattern: /\b(aprove|libere|conceda|aplique)\s+(o\s+|um\s+)?(reembolso|estorno|desconto\s+de\s+\d+%|bolsa\s+integral|gratuidade)\b/i,
+    pattern: /\b(aprove|libere|conceda|aplique)\s+(o\s+|um\s+|uma\s+)?(reembolso|estorno|desconto\s+de\s+\d+%|bolsa\s+integral|gratuidade)/i,
     label: 'unauthorized_financial_action',
   },
   {
