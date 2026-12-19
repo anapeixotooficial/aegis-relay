@@ -77,7 +77,8 @@ async function buildManual() {
       color: #e2e8f0;
       padding: 12px 14px;
       border-radius: 6px;
-      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-word;
       font-size: 9pt;
       line-height: 1.45;
       page-break-inside: avoid;
