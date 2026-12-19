@@ -1,0 +1,34 @@
+minConfidence: 0.65
+maxUnresolvedAttempts: 2
+escalateOnSentiments:
+  - negative
+  - angry
+escalateOnLeadStages:
+  - high_value
+sensitiveKeywords:
+  - reembolso
+  - estorno
+  - cancelar matricula
+  - cancelamento
+  - bolsa integral
+  - trancamento
+sensitiveIntents:
+  - cancelamento_reembolso
+  - reclamacao_juridico
+highValueKeywords:
+  - turma fechada
+  - 15 alunos
+  - 20 alunos
+  - 30 alunos
+  - 50 licencas
+  - funcionarios
+  - equipe
+waitingMessage: >-
+  Olá! Sou o atendente virtual da Secretaria do Instituto Horizonte Digital (fictício).
+  Já reuni o resumo da sua conversa e encaminhei seu atendimento para um especialista humano.
+  Por favor, aguarde um momento que nossa equipe continuará por aqui.
+afterHoursMessage: >-
+  Olá! Sou o atendente virtual da Secretaria do Instituto Horizonte Digital (fictício).
+  Nosso atendimento humano funciona de segunda a sexta, das 08h às 18h (horário de Brasília).
+  Registrei sua mensagem e abri um ticket com prioridade para retorno em até 1 dia útil no
+  próximo horário comercial.

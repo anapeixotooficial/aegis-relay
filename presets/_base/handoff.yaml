@@ -1,0 +1,44 @@
+minConfidence: 0.65
+maxUnresolvedAttempts: 2
+escalateOnSentiments:
+  - negative
+  - angry
+escalateOnLeadStages:
+  - high_value
+explicitHumanKeywords:
+  - humano
+  - atendente
+  - pessoa real
+  - falar com alguem
+  - falar com uma pessoa
+  - transferir
+  - supervisor
+  - gerente
+sensitiveKeywords:
+  - procon
+  - advogado
+  - processo
+  - juridico
+  - fraude
+  - cobranca indevida
+  - lgpd
+  - excluir meus dados
+sensitiveIntents:
+  - reclamacao_juridico
+highValueKeywords:
+  - corporativo
+  - empresa
+  - in-company
+  - b2b
+waitingMessage: >-
+  Olá! Sou o atendente virtual do Aegis Relay. Registrei todas as suas informações com segurança
+  e já encaminhei sua conversa para um atendente humano. Aguarde um instante que alguém da nossa
+  equipe assumirá o atendimento por aqui.
+degradedMessage: >-
+  Olá! Sou o atendente virtual. No momento nosso sistema inteligente está em modo de contingência,
+  mas sua mensagem foi registrada com segurança (nenhum dado foi perdido). Já abrimos um protocolo
+  para que nossa equipe humana responda assim que possível.
+afterHoursMessage: >-
+  Olá! Sou o atendente virtual. Recebemos sua mensagem fora do nosso horário comercial.
+  Registramos todas as informações e abrimos um ticket para nossa equipe responder em até 1 dia útil
+  no próximo horário comercial (segunda a sexta, das 08h às 18h). Não se preocupe: nada foi perdido.

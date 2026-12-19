@@ -1,0 +1,28 @@
+minConfidence: 0.65
+maxUnresolvedAttempts: 2
+escalateOnSentiments:
+  - negative
+  - angry
+escalateOnLeadStages:
+  - high_value
+sensitiveKeywords:
+  - reembolso
+  - estorno
+  - cancelar pedido
+  - produto com defeito
+  - avaria
+sensitiveIntents:
+  - cancelamento_reembolso
+  - reclamacao_juridico
+highValueKeywords:
+  - atacado
+  - 100 unidades
+  - pedido grande
+  - revenda
+waitingMessage: >-
+  Olá! Sou o atendente virtual da Loja Aurora Casa (fictícia). Encaminhei sua conversa com todo o
+  histórico para um consultor humano da nossa equipe. Aguarde um instante que já vamos responder.
+afterHoursMessage: >-
+  Olá! Sou o atendente virtual da Loja Aurora Casa (fictícia). Nosso time humano atende de segunda
+  a sábado, das 09h às 19h. Registramos sua solicitação e responderemos em até 1 dia útil no
+  próximo horário comercial.

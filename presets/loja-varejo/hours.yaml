@@ -1,0 +1,5 @@
+timezone: America/Sao_Paulo
+businessDays: [1, 2, 3, 4, 5, 6]
+startHour: 9
+endHour: 19
+slaDescription: em até 1 dia útil (segunda a sábado, das 09h às 19h)

@@ -1,0 +1,17 @@
+intents:
+  - id: saudacao
+    description: Cumprimento inicial ou abertura de conversa
+    examples: ["oi", "olá", "bom dia", "boa tarde"]
+    sensitive: false
+  - id: pedido_humano
+    description: Cliente pede explicitamente para falar com um humano ou atendente
+    examples: ["quero falar com um humano", "me transfere para atendente"]
+    sensitive: false
+  - id: reclamacao_juridico
+    description: Reclamação grave, menção a Procon, advogado ou processo judicial
+    examples: ["vou ao procon", "falar com meu advogado", "cobrança indevida"]
+    sensitive: true
+  - id: indefinido
+    description: Mensagem ambígua ou fora do escopo compreendido
+    examples: ["???", "não entendi nada"]
+    sensitive: false

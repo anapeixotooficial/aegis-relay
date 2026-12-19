@@ -1,0 +1,25 @@
+intents:
+  - id: preco_pagamento
+    description: Preço de produtos, formas de pagamento, PIX e parcelamento
+    examples: ["quanto custa a luminária?", "parcela no cartão?"]
+    sensitive: false
+  - id: entrega_troca
+    description: Prazo de entrega, frete, troca, devolução e garantia
+    examples: ["qual o prazo de entrega?", "como funciona a troca?"]
+    sensitive: false
+  - id: pedido_compra
+    description: Como comprar ou acompanhar disponibilidade de itens
+    examples: ["como faço o pedido?", "tem em estoque?"]
+    sensitive: false
+  - id: venda_atacado
+    description: Compras em grande volume, atacado ou pedidos corporativos
+    examples: ["quero comprar 100 unidades para minha empresa"]
+    sensitive: false
+  - id: cancelamento_reembolso
+    description: Cancelamento de pedido ou solicitação de estorno
+    examples: ["quero cancelar meu pedido e estornar"]
+    sensitive: true
+  - id: duvida_geral
+    description: Dúvida geral sobre a loja
+    examples: ["vocês têm loja física?"]
+    sensitive: false
